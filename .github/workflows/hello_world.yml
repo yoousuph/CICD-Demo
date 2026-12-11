@@ -1,8 +1,9 @@
 name: ci demo
-on: workflow dispatch
-  job:
-    hello:
-      runs-on: ubuntu-latest
-      step:
-        - name: print hello world
-          run:  echo "hello world"
+on: 
+  workflow_dispatch:
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print hello world
+        run:  echo "hello world"
